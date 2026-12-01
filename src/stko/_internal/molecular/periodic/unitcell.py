@@ -144,12 +144,12 @@ class UnitCell(PeriodicInfo):
             vector_2 = (
                 lattice_vectors[1] * bohr_to_ang
                 if lattice_units == "bohr"
-                else lattice_vectors[0]
+                else lattice_vectors[1]
             )
             vector_3 = (
                 lattice_vectors[2] * bohr_to_ang
                 if lattice_units == "bohr"
-                else lattice_vectors[0]
+                else lattice_vectors[2]
             )
         elif cell_parameters is not None:
             vector_1, vector_2, vector_3 = get_from_parameters(
